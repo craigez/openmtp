@@ -195,7 +195,7 @@
     "node-abi": "^3.24.0",
     "optimize-css-assets-webpack-plugin": "^6.0.1",
     "pkg-dir": "^6.0.1",
-    "postcss": "8.4.31",
+    "postcss": "8.5.10",
     "prettier": "^2.7.1",
     "prettier-stylelint": "https://github.com/ganeshrvel/prettier-stylelint.git",
     "react-hot-loader": "^4.13.0",
